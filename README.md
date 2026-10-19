@@ -18,6 +18,8 @@ Asterloom checks a small, explicit game-quest model, finds paths that leave the 
 
 Python 3.11 or newer is enough. The core has **zero runtime dependencies**, and the demo needs no GPU, model, API key, or network connection.
 
+This requirement applies to the offline verifier and demo. Optional model inference and future fine-tuning use separate environments. There is no training pipeline in this release; see the [first-training plan (Chinese)](docs/training-plan.zh-CN.md).
+
 ```bash
 git clone https://github.com/scholardream/Asterloom.git
 cd Asterloom
