@@ -218,3 +218,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Asterloom local configuration and generated artifacts
+.env.*
+!.env.example
+/artifacts/
+/checkpoints/
+*.safetensors
+*.ckpt
+node_modules/

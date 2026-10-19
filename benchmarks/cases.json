@@ -1,0 +1,49 @@
+[
+  {
+    "id": "linear_happy_path", "source": "authored-synthetic", "expected": [],
+    "world": {"schema_version": "1.0", "title": "Linear path", "quests": [
+      {"id": "intro"}, {"id": "finish", "requires": {"completed": ["intro"]}}
+    ], "goals": ["finish"]}
+  },
+  {
+    "id": "optional_shrine_consumes_key", "source": "authored-synthetic", "sample": "shrine.json",
+    "expected": [["SOFTLOCK", ["light_shrine"]]]
+  },
+  {
+    "id": "lost_key_is_recoverable", "source": "authored-synthetic", "expected": [],
+    "world": {"schema_version": "1.0", "title": "Recovery path", "items": {"key": {"initial": 0, "max": 1}},
+      "quests": [
+        {"id": "find", "effects": {"items": {"key": 1}}},
+        {"id": "spend", "requires": {"completed": ["find"], "items": {"key": 1}}, "effects": {"items": {"key": -1}}},
+        {"id": "recover", "requires": {"completed": ["spend"]}, "effects": {"items": {"key": 1}}},
+        {"id": "finish", "requires": {"completed": ["find"], "items": {"key": 1}}, "effects": {"items": {"key": -1}}}
+      ], "goals": ["finish"]}
+  },
+  {
+    "id": "flag_transition_softlock", "source": "authored-synthetic", "expected": [["SOFTLOCK", ["disable_gate"]]],
+    "world": {"schema_version": "1.0", "title": "A disabled gate", "flags": {"ready": true}, "quests": [
+      {"id": "disable_gate", "effects": {"flags": {"ready": false}}},
+      {"id": "finish", "requires": {"flags": {"ready": true}}}
+    ], "goals": ["finish"]}
+  },
+  {
+    "id": "cyclic_prerequisites", "source": "authored-synthetic",
+    "expected": [["GOAL_UNREACHABLE", ["b"]], ["UNREACHABLE_QUEST", ["a"]], ["UNREACHABLE_QUEST", ["b"]]],
+    "world": {"schema_version": "1.0", "title": "Mutual prerequisites", "quests": [
+      {"id": "a", "requires": {"completed": ["b"]}}, {"id": "b", "requires": {"completed": ["a"]}}
+    ], "goals": ["b"]}
+  },
+  {
+    "id": "individual_goals_reachable_but_not_together", "source": "authored-synthetic",
+    "expected": [["GOAL_UNREACHABLE", ["a", "b"]]],
+    "world": {"schema_version": "1.0", "title": "One key, two mandatory gates", "items": {"key": {"initial": 1, "max": 1}},
+      "quests": [
+        {"id": "a", "requires": {"items": {"key": 1}}, "effects": {"items": {"key": -1}}},
+        {"id": "b", "requires": {"items": {"key": 1}}, "effects": {"items": {"key": -1}}}
+      ], "goals": ["a", "b"]}
+  },
+  {
+    "id": "budget_exhausted_is_inconclusive", "source": "authored-synthetic", "sample": "shrine.json", "max_states": 1,
+    "expected": [["SEARCH_LIMIT_REACHED", []]]
+  }
+]

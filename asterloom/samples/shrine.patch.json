@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "base_sha256": "12db90604d2fc2af0e3846f96641368144c760a27ed95deadba784d9cde952ab",
+  "rationale": "The optional shrine requires possession of the key but should not consume it.",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/quests/1/effects/items/silver_key",
+      "value": 0
+    }
+  ]
+}

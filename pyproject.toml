@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asterloom"
+version = "0.1.0"
+description = "Trace quest softlocks, propose scoped patches, and verify the result."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "scholardream" }]
+dependencies = []
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Topic :: Games/Entertainment",
+  "Topic :: Software Development :: Testing",
+]
+
+[project.urls]
+Repository = "https://github.com/scholardream/Asterloom"
+Issues = "https://github.com/scholardream/Asterloom/issues"
+
+[project.scripts]
+asterloom = "asterloom.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["asterloom*"]
+
+[tool.setuptools.package-data]
+asterloom = ["samples/*.json"]
