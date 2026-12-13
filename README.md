@@ -10,7 +10,9 @@
 
 Asterloom checks a small, explicit game-quest model, finds paths that leave the player unable to reach the ending, and verifies scoped repairs. Every softlock finding includes a replayable action sequence and the resulting state.
 
-**Status: experimental prototype.** The current input is Asterloom JSON, not a Unity, Unreal, Yarn Spinner, or proprietary game export. Engine adapters and real-project validation are future work. The offline demo uses a supplied patch. An optional Ollama planner can propose a patch; an independent verifier decides whether it improves the modeled world.
+**Status: experimental prototype.** The core reads Asterloom JSON. The engine experiment below uses a dedicated adapter for one historical case. The offline demo uses a supplied patch. An optional Ollama planner can propose a patch. An independent verifier checks whether it improves the modeled world.
+
+**[Engine replay · 真实引擎案例](benchmarks/ghosts/)** — A companion speaks after leaving the ship. Five repair options face the same three saves in Endless Sky. [Review the measurements](benchmarks/ghosts/README.md) offline or rerun the official engine on Windows.
 
 ![Asterloom evidence report showing the shrine softlock and its reachable-state graph](docs/assets/demo.png)
 
@@ -87,12 +89,12 @@ python -m pip install -e .
 asterloom --help
 ```
 
-The benchmark is a small set of authored synthetic regression fixtures, **not an independent research benchmark or evidence of production accuracy**. Tests and the demo do not call a paid service. The evaluation plan separates correctness tests from future held-out engine projects and model comparisons.
+`benchmarks.run` checks authored synthetic fixtures. The separate Ghosts replay exercises one historical mechanism in a reduced engine scenario. Neither measures production accuracy. Tests and the demo do not call a paid service. The evaluation plan separates correctness tests from future held-out engine projects and model comparisons.
 
 ## Next milestones
 
 - Validate the problem against real authoring workflows and compare existing diagnostic tools.
-- Implement one engine/dialogue-format adapter with documented semantic limitations.
+- Extend the [Ghosts replay](benchmarks/ghosts/) to an independently sourced quest family and document unsupported engine behavior.
 - Build independently reviewed failure cases and separate development/evaluation splits.
 - Compare rules/search, direct model editing, and verifier-guided model editing under the same edit budget.
 

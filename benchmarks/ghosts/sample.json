@@ -1,0 +1,499 @@
+{
+  "case": "endless-sky/ghosts-14-15",
+  "release_sha256": "f5d5b7dde37a486b0cbf873e0ece502c0747b660ee133e31c1e4f73559a815ef",
+  "engine_sha256": "1fe4d54bdda91501f2c604a0b62a1cf6832155ba91cb9cb32823c170d1decebd",
+  "content_sha256_lf": "709be82e506bb7f16ab58c20c19daa81824e76d3356bcdec4130ef00cdb843db",
+  "migration_source_sha256_lf": "7914228b7c677a816c824127b0b8d6a33afc25f7e747eee4cf6ca88d43939366",
+  "seed": 42,
+  "scope": "reduced settlement on Earth, synthetic pilot",
+  "model_inference_used": false,
+  "fixtures": {
+    "stuck": {
+      "order": [
+        "q15",
+        "q14"
+      ],
+      "entered_at_start": true,
+      "clear_on_complete": true,
+      "state": {
+        "active14": 1,
+        "done14": 0,
+        "entered": 0,
+        "migration": 0
+      },
+      "sha256": "fb1a89da08f101d1a45b655d9f98ef5063f8a60fe11724c4003f0608e8d9b03f"
+    },
+    "finished": {
+      "order": [
+        "q14",
+        "q15"
+      ],
+      "entered_at_start": true,
+      "clear_on_complete": true,
+      "state": {
+        "active14": 0,
+        "done14": 1,
+        "entered": 0,
+        "migration": 0
+      },
+      "sha256": "b6c3602f18e7a06394b467d159b187e9b0125b013533a7fba5035fc6732454c4"
+    },
+    "marked": {
+      "order": [
+        "q15",
+        "q14"
+      ],
+      "entered_at_start": true,
+      "clear_on_complete": false,
+      "state": {
+        "active14": 0,
+        "done14": 1,
+        "entered": 1,
+        "migration": 0
+      },
+      "sha256": "d8e0aedac0bc0d06bbd71b4490b97ca9968c2227e960a79f4420389c3cca2ebb"
+    }
+  },
+  "variants": {
+    "prevention_only": {
+      "rows": {
+        "stuck": {
+          "input_sha256": "fb1a89da08f101d1a45b655d9f98ef5063f8a60fe11724c4003f0608e8d9b03f",
+          "states": [
+            {
+              "active14": 1,
+              "done14": 0,
+              "entered": 0,
+              "migration": 0
+            },
+            {
+              "active14": 1,
+              "done14": 0,
+              "entered": 0,
+              "migration": 0
+            },
+            {
+              "active14": 1,
+              "done14": 0,
+              "entered": 0,
+              "migration": 0
+            }
+          ],
+          "first_dialogue": true,
+          "final_dialogue": true,
+          "seconds": 17.198
+        },
+        "finished": {
+          "input_sha256": "b6c3602f18e7a06394b467d159b187e9b0125b013533a7fba5035fc6732454c4",
+          "states": [
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 0,
+              "migration": 0
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 0,
+              "migration": 0
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 0,
+              "migration": 0
+            }
+          ],
+          "first_dialogue": false,
+          "final_dialogue": false,
+          "seconds": 17.64
+        },
+        "marked": {
+          "input_sha256": "d8e0aedac0bc0d06bbd71b4490b97ca9968c2227e960a79f4420389c3cca2ebb",
+          "states": [
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 0
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 0
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 0
+            }
+          ],
+          "first_dialogue": false,
+          "final_dialogue": false,
+          "seconds": 17.306
+        }
+      },
+      "companion_dialogue": true,
+      "policies": {
+        "preserve_finished": false,
+        "backfill_entry": false,
+        "quiet_first_departure": false
+      }
+    },
+    "upstream": {
+      "rows": {
+        "stuck": {
+          "input_sha256": "fb1a89da08f101d1a45b655d9f98ef5063f8a60fe11724c4003f0608e8d9b03f",
+          "states": [
+            {
+              "active14": 1,
+              "done14": 0,
+              "entered": 0,
+              "migration": 0
+            },
+            {
+              "active14": 1,
+              "done14": 0,
+              "entered": 1,
+              "migration": 1
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 1
+            }
+          ],
+          "first_dialogue": true,
+          "final_dialogue": false,
+          "seconds": 17.753
+        },
+        "finished": {
+          "input_sha256": "b6c3602f18e7a06394b467d159b187e9b0125b013533a7fba5035fc6732454c4",
+          "states": [
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 0,
+              "migration": 0
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 1
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 1
+            }
+          ],
+          "first_dialogue": false,
+          "final_dialogue": false,
+          "seconds": 17.447
+        },
+        "marked": {
+          "input_sha256": "d8e0aedac0bc0d06bbd71b4490b97ca9968c2227e960a79f4420389c3cca2ebb",
+          "states": [
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 0
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 0
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 0
+            }
+          ],
+          "first_dialogue": false,
+          "final_dialogue": false,
+          "seconds": 17.8
+        }
+      },
+      "companion_dialogue": true,
+      "policies": {
+        "preserve_finished": false,
+        "backfill_entry": true,
+        "quiet_first_departure": false
+      }
+    },
+    "active_only": {
+      "rows": {
+        "stuck": {
+          "input_sha256": "fb1a89da08f101d1a45b655d9f98ef5063f8a60fe11724c4003f0608e8d9b03f",
+          "states": [
+            {
+              "active14": 1,
+              "done14": 0,
+              "entered": 0,
+              "migration": 0
+            },
+            {
+              "active14": 1,
+              "done14": 0,
+              "entered": 1,
+              "migration": 1
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 1
+            }
+          ],
+          "first_dialogue": true,
+          "final_dialogue": false,
+          "seconds": 17.958
+        },
+        "finished": {
+          "input_sha256": "b6c3602f18e7a06394b467d159b187e9b0125b013533a7fba5035fc6732454c4",
+          "states": [
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 0,
+              "migration": 0
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 0,
+              "migration": 0
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 0,
+              "migration": 0
+            }
+          ],
+          "first_dialogue": false,
+          "final_dialogue": false,
+          "seconds": 18.281
+        },
+        "marked": {
+          "input_sha256": "d8e0aedac0bc0d06bbd71b4490b97ca9968c2227e960a79f4420389c3cca2ebb",
+          "states": [
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 0
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 0
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 0
+            }
+          ],
+          "first_dialogue": false,
+          "final_dialogue": false,
+          "seconds": 17.998
+        }
+      },
+      "companion_dialogue": true,
+      "policies": {
+        "preserve_finished": true,
+        "backfill_entry": false,
+        "quiet_first_departure": false
+      }
+    },
+    "upstream_guard": {
+      "rows": {
+        "stuck": {
+          "input_sha256": "fb1a89da08f101d1a45b655d9f98ef5063f8a60fe11724c4003f0608e8d9b03f",
+          "states": [
+            {
+              "active14": 1,
+              "done14": 0,
+              "entered": 0,
+              "migration": 0
+            },
+            {
+              "active14": 1,
+              "done14": 0,
+              "entered": 1,
+              "migration": 1
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 1
+            }
+          ],
+          "first_dialogue": false,
+          "final_dialogue": false,
+          "seconds": 17.815
+        },
+        "finished": {
+          "input_sha256": "b6c3602f18e7a06394b467d159b187e9b0125b013533a7fba5035fc6732454c4",
+          "states": [
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 0,
+              "migration": 0
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 1
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 1
+            }
+          ],
+          "first_dialogue": false,
+          "final_dialogue": false,
+          "seconds": 18.083
+        },
+        "marked": {
+          "input_sha256": "d8e0aedac0bc0d06bbd71b4490b97ca9968c2227e960a79f4420389c3cca2ebb",
+          "states": [
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 0
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 0
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 0
+            }
+          ],
+          "first_dialogue": false,
+          "final_dialogue": false,
+          "seconds": 17.796
+        }
+      },
+      "companion_dialogue": true,
+      "policies": {
+        "preserve_finished": false,
+        "backfill_entry": true,
+        "quiet_first_departure": true
+      }
+    },
+    "active_only_guard": {
+      "rows": {
+        "stuck": {
+          "input_sha256": "fb1a89da08f101d1a45b655d9f98ef5063f8a60fe11724c4003f0608e8d9b03f",
+          "states": [
+            {
+              "active14": 1,
+              "done14": 0,
+              "entered": 0,
+              "migration": 0
+            },
+            {
+              "active14": 1,
+              "done14": 0,
+              "entered": 1,
+              "migration": 1
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 1
+            }
+          ],
+          "first_dialogue": false,
+          "final_dialogue": false,
+          "seconds": 18.167
+        },
+        "finished": {
+          "input_sha256": "b6c3602f18e7a06394b467d159b187e9b0125b013533a7fba5035fc6732454c4",
+          "states": [
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 0,
+              "migration": 0
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 0,
+              "migration": 0
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 0,
+              "migration": 0
+            }
+          ],
+          "first_dialogue": false,
+          "final_dialogue": false,
+          "seconds": 18.259
+        },
+        "marked": {
+          "input_sha256": "d8e0aedac0bc0d06bbd71b4490b97ca9968c2227e960a79f4420389c3cca2ebb",
+          "states": [
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 0
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 0
+            },
+            {
+              "active14": 0,
+              "done14": 1,
+              "entered": 1,
+              "migration": 0
+            }
+          ],
+          "first_dialogue": false,
+          "final_dialogue": false,
+          "seconds": 18.434
+        }
+      },
+      "companion_dialogue": true,
+      "policies": {
+        "preserve_finished": true,
+        "backfill_entry": false,
+        "quiet_first_departure": true
+      }
+    }
+  }
+}
